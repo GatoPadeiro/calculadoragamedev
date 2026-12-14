@@ -54,14 +54,6 @@ Quase toda mudança de lei ou de taxa é só editar um arquivo em `src/dados/`, 
 
 O que mais ajuda é apontar regra errada ou desatualizada. Abra uma issue dizendo o que mudou e de onde veio a informação (lei, instrução normativa, página oficial da loja). Pull requests são bem-vindos; se mexer em regra, coloque a fonte no próprio dado e um teste com o valor conferido.
 
-## Publicação
-
-O site é estático e roda num Worker da Cloudflare (`wrangler.toml`). Cada envio para o GitHub publica sozinho; para publicar direto do computador:
-
-```bash
-npm run publicar
-```
-
 ## Licença
 
 MIT. Pode usar, copiar e adaptar à vontade, só mantenha o aviso de copyright ( maas seria bacana se ajudasse a melhorar :) ).
